@@ -1,5 +1,7 @@
 Flask==2.3.3
 pdfplumber==0.10.3
+gunicorn
+
 Werkzeug==2.3.7
 Jinja2==3.1.2
 click==8.1.6
