@@ -1,0 +1,99 @@
+:root {
+    --emerald: #059669;
+    --excellent: #10b981;
+    --good: #3b82f6;
+    --average: #f59e0b;
+    --poor: #ef4444;
+    --bg: #f9fafb;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--bg);
+    color: #1f2937;
+    margin: 0;
+    padding: 0; /* Changed from 40px to fix layout */
+}
+
+/* Navbar & Layout */
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.main-wrapper {
+    max-width: 950px;
+    margin: auto;
+}
+
+/* Cards */
+.card {
+    background: var(--white);
+    border: none;
+    border-radius: 20px;
+    padding: 40px;
+    margin-bottom: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+}
+
+/* Footer */
+.footer {
+    background: #212529;
+    color: white;
+    padding: 40px 0;
+    margin-top: 60px;
+    border-top: 4px solid #0d6efd;
+}
+
+/* Buttons */
+.cta-btn {
+    width: 100%;
+    padding: 18px;
+    background: var(--emerald);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cta-btn:hover {
+    background: #047857;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(5, 150, 105, 0.3);
+}
+
+/* Rating Badges */
+.rating-badge {
+    padding: 12px 30px;
+    border-radius: 40px;
+    color: #fff;
+    font-weight: 800;
+}
+
+.excellent { background: var(--excellent); }
+.good { background: var(--good); }
+.average { background: var(--average); }
+.needs-improvement { background: var(--poor); }
+
+/* MISSING CLASSES - Added below */
+.badge-skill {
+    background: #e7f5ff;
+    color: #0d6efd;
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: 1px solid #b6d4fe;
+    font-weight: 600;
+    display: inline-block;
+    margin: 2px;
+}
+
+.step-box {
+    background: #f8f9fa;
+    border-left: 4px solid #0d6efd;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
